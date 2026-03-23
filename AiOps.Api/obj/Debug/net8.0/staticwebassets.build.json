@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "4frUPGxDrmeWU4bHkihMK3CGJtI7vfRPYAiRheH6oRY=",
+  "Source": "AiOps.Api",
+  "BasePath": "_content/AiOps.Api",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}

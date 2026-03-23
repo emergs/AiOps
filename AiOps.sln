@@ -1,0 +1,28 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AiOps.Api", "AiOps.Api\AiOps.Api.csproj", "{3A737FF0-34C6-425E-8B5C-FC69ECDF0E06}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AiOps.McpServer", "AiOps.McpServer\AiOps.McpServer.csproj", "{CDCCC138-1BC8-4BD0-8ACE-FF0588630844}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{3A737FF0-34C6-425E-8B5C-FC69ECDF0E06}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3A737FF0-34C6-425E-8B5C-FC69ECDF0E06}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3A737FF0-34C6-425E-8B5C-FC69ECDF0E06}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3A737FF0-34C6-425E-8B5C-FC69ECDF0E06}.Release|Any CPU.Build.0 = Release|Any CPU
+		{CDCCC138-1BC8-4BD0-8ACE-FF0588630844}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CDCCC138-1BC8-4BD0-8ACE-FF0588630844}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CDCCC138-1BC8-4BD0-8ACE-FF0588630844}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CDCCC138-1BC8-4BD0-8ACE-FF0588630844}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
